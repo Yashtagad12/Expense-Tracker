@@ -41,6 +41,8 @@ import {
 
 import { useTransactions } from "../context/TransactionContext";
 
+import { validateTransaction } from "../utils/transactionValidation";
+
 const categories = [
     "Salary",
     "Freelance",
@@ -185,6 +187,19 @@ function Transactions() {
     // Add a new transaction or update an existing one.
     const handleSubmit = (event) => {
         event.preventDefault();
+        const validationErrors = validateTransaction({
+            title,
+            category,
+            date,
+            amount,
+            type,
+        });
+
+        setErrors(validationErrors);
+
+        if (Object.keys(validationErrors).length > 0) {
+            return;
+        }
 
         if (!validateForm()) {
             return;
