@@ -188,11 +188,11 @@ function Transactions() {
     const handleSubmit = (event) => {
         event.preventDefault();
         const validationErrors = validateTransaction({
-            title,
-            category,
-            date,
-            amount,
-            type,
+            title: formData.title,
+            category: formData.category,
+            date: formData.date,
+            amount: formData.amount,
+            type: formData.type,
         });
 
         setErrors(validationErrors);
