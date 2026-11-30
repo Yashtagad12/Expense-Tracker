@@ -10,7 +10,7 @@ import {
     Typography,
 } from "@mui/material";
 
-import AccountBalanceWalletRoundedIcon from "@mui/icons-material/AccountBalanceWalletRounded";
+import QueryStatsIcon from "@mui/icons-material/QueryStats";
 import DashboardRoundedIcon from "@mui/icons-material/DashboardRounded";
 import ReceiptLongRoundedIcon from "@mui/icons-material/ReceiptLongRounded";
 import BarChartRoundedIcon from "@mui/icons-material/BarChartRounded";
@@ -78,7 +78,7 @@ function Sidebar({ mobileOpen, onClose }) {
                         color: "primary.contrastText",
                     }}
                 >
-                    <AccountBalanceWalletRoundedIcon />
+                    <QueryStatsIcon />
                 </Box>
 
                 <Box>
@@ -185,7 +185,7 @@ function Sidebar({ mobileOpen, onClose }) {
                 sx={{
                     p: 2,
                     borderRadius: 3,
-                    bgcolor: "secondary.light",
+                    bgcolor: "primary.light",
                     border: "1px solid",
                     borderColor: "divider",
                     mb: 2,

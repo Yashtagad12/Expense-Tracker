@@ -123,7 +123,7 @@ function RecentTransactions({ transactions = initialTransactions }) {
                                         height: 42,
                                         flexShrink: 0,
                                         bgcolor: isIncome ? "success.light" : "action.hover",
-                                        color: isIncome ? "success.main" : "text.secondary",
+                                        color: isIncome ? "success.main" : "text.primary",
                                     }}
                                 >
                                     {categoryIcons[transaction.category] || (
