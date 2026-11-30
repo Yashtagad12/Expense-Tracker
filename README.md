@@ -1,10 +1,10 @@
 # 💰 Monetra — Personal Finance & Expense Tracker
 
-<!-- ![Monetra Banner](./src/assets/banner.png) -->
+![Monetra Banner](./src/assets/1.png)
 
 **A modern, responsive personal finance dashboard built with React and Material UI**
 
-[![React](https://img.shields.io/badge/React-18.x-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+[![React](https://img.shields.io/badge/React-18.x-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-Build_Tool-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Material UI](https://img.shields.io/badge/MUI-Component_Library-007FFF?style=for-the-badge&logo=mui&logoColor=white)](https://mui.com/)
 [![Vitest](https://img.shields.io/badge/Vitest-Tested-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)](https://vitest.dev/)
@@ -116,23 +116,29 @@ Rather than relying on a backend, Monetra persists everything — transactions, 
 
 ## 📸 Screenshots
 
-<!-- ### 📊 Dashboard Overview -->
-<!-- ![Dashboard](./src/assets/screenshots/dashboard.png) -->
+### 📊 Dashboard Overview
 
-<!-- ### 💳 Transactions Management -->
-<!-- ![Transactions](./src/assets/screenshots/transactions.png) -->
+![Dashboard](./src/assets/screenshots/1.png)
 
-<!-- ### 🎯 Budget Management -->
-<!-- ![Budgets](./src/assets/screenshots/budgets.png) -->
+### 💳 Transactions Management
 
-<!-- ### 📈 Reports & Analytics -->
-<!-- ![Reports](./src/assets/screenshots/reports.png) -->
+![Transactions](./src/assets/screenshots/2.png)
 
-<!-- ### 🌙 Dark Mode -->
-<!-- ![Dark Mode](./src/assets/screenshots/dark-mode.png) -->
+### 🎯 Budget Management
 
-<!-- ### 📱 Responsive Mobile View -->
-<!-- ![Mobile](./src/assets/screenshots/mobile.png) -->
+![Budgets](./src/assets/3.png)
+
+### 📈 Reports & Analytics
+
+![Reports](./src/assets/4.png)
+
+### ☀️ Light Mode
+
+![Dark Mode](./src/assets/5.png)
+
+### 📱 Responsive Mobile View
+
+![Mobile](./src/assets/6.png)
 
 _Screenshots coming soon._
 
@@ -438,7 +444,5 @@ The generated production files will be available inside the `dist/` directory.
 This project is open source and available under the MIT License.
 
 ---
-
-**Built with ❤️ using React & Material UI**
 
 _💰 Monetra — Practice project exploring personal finance dashboards and React state management_
