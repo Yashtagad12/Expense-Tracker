@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useState } from "react";
 
-const STORAGE_KEY = "finora-budgets";
+const STORAGE_KEY = "Monetra-budgets";
 
 const initialBudgets = [];
 
@@ -26,7 +26,7 @@ function getInitialBudgets() {
             }
         }
     } catch (error) {
-        console.error("Unable to load Finora budgets:", error);
+        console.error("Unable to load Monetra budgets:", error);
     }
 
     return initialBudgets;
@@ -39,7 +39,7 @@ export function BudgetProvider({ children }) {
         try {
             localStorage.setItem(STORAGE_KEY, JSON.stringify(budgets));
         } catch (error) {
-            console.error("Unable to save Finora budgets:", error);
+            console.error("Unable to save Monetra budgets:", error);
         }
     }, [budgets]);
 

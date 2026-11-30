@@ -83,7 +83,7 @@ function Sidebar({ mobileOpen, onClose }) {
 
                 <Box>
                     <Typography variant="h6" sx={{ lineHeight: 1.2 }}>
-                        Finora
+                        Monetra
                     </Typography>
 
                     <Typography variant="caption" color="text.secondary">
@@ -210,7 +210,7 @@ function Sidebar({ mobileOpen, onClose }) {
                     color="primary"
                     onClick={onClose}
                 >
-                    Explore Finora
+                    Explore Monetra
                 </Button>
             </Box>
 

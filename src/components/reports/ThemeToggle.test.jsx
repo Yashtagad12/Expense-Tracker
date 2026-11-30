@@ -25,7 +25,7 @@ function ThemeToggle() {
 
 describe("Theme Toggle", () => {
     it("starts in light mode when no preference is saved", () => {
-        localStorage.removeItem("finora-color-mode");
+        localStorage.removeItem("Monetra-color-mode");
 
         render(
             <ColorModeProvider>
@@ -39,7 +39,7 @@ describe("Theme Toggle", () => {
     });
 
     it("switches to dark mode when clicked", async () => {
-        localStorage.removeItem("finora-color-mode");
+        localStorage.removeItem("Monetra-color-mode");
 
         const user = userEvent.setup();
 

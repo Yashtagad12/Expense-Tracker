@@ -33,7 +33,7 @@ describe("ColorModeContext", () => {
     });
 
     it("loads the saved theme from Local Storage", () => {
-        localStorage.setItem("finora-color-mode", "dark");
+        localStorage.setItem("Monetra-color-mode", "dark");
 
         render(
             <ColorModeProvider>
@@ -61,7 +61,7 @@ describe("ColorModeContext", () => {
 
         await waitFor(() => {
             expect(
-                localStorage.getItem("finora-color-mode")
+                localStorage.getItem("Monetra-color-mode")
             ).toBe("dark");
         });
     });

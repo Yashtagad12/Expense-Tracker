@@ -1,7 +1,7 @@
 import { createContext, useContext, useEffect, useState } from "react";
 import initialTransactions from "../data/initialTransactions";
 
-const STORAGE_KEY = "finora-transactions";
+const STORAGE_KEY = "Monetra-transactions";
 
 const TransactionContext = createContext();
 
@@ -17,7 +17,7 @@ function getInitialTransactions() {
         }
 
     } catch (error) {
-        console.error("Unable to load Finora transactions:", error);
+        console.error("Unable to load Monetra transactions:", error);
     }
 
     return initialTransactions;
@@ -30,7 +30,7 @@ export function TransactionProvider({ children }) {
         try {
             localStorage.setItem(STORAGE_KEY, JSON.stringify(transactions));
         } catch (error) {
-            console.error("Unable to save Finora transactions:", error);
+            console.error("Unable to save Monetra transactions:", error);
         }
     }, [transactions]);
 

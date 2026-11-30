@@ -237,7 +237,7 @@ function Reports() {
 
     function handleExportCSV() {
         const rows = [
-            ["Finora - Monthly Financial Report"],
+            ["Monetra - Monthly Financial Report"],
             ["Report Month", formatMonth(selectedMonth)],
             [],
             ["Financial Summary"],
@@ -266,7 +266,7 @@ function Reports() {
             ]),
         ];
 
-        downloadCSV(rows, `finora-report-${selectedMonth}.csv`);
+        downloadCSV(rows, `Monetra-report-${selectedMonth}.csv`);
     }
 
     const hasTransactions = monthlyTransactions.length > 0;
