@@ -32,7 +32,7 @@ function Header({ onMenuClick }) {
         "/reports": "Reports",
     };
 
-    const currentTitle = pageTitles[location.pathname] || "Finora";
+    const currentTitle = pageTitles[location.pathname] || "Monetra";
 
     const { mode, toggleColorMode } = useColorMode();
 
@@ -151,7 +151,7 @@ function Header({ onMenuClick }) {
                 {/* User profile */}
                 <Tooltip title="Your profile">
                     <Avatar
-                        alt="Finora user"
+                        alt="Monetra user"
                         sx={{
                             width: { xs: 34, sm: 38 },
                             height: { xs: 34, sm: 38 },

@@ -14,7 +14,7 @@ import {
 
 const ColorModeContext = createContext(null);
 
-const STORAGE_KEY = "finora-color-mode";
+const STORAGE_KEY = "Monetra-color-mode";
 
 function getInitialMode() {
     try {
